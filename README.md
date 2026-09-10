@@ -1,4 +1,4 @@
-# Bot Discord IA - Version basique 
+# Bot Discord IA - Version basique
 
 Un bot avec une seule commande `/demande` qui répond avec une personnalité définie,
 via l'API gratuite de Groq.
