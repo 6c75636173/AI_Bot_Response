@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Lancer le bot Discord",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/bot.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "python": "C:\\Users\\Lucas\\.lmstudio\\extensions\\backends\\vendor\\_amphibian\\cpython3.11-win-x86@6\\python.exe",
+            "justMyCode": true
+        }
+    ]
+}

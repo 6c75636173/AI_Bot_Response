@@ -10,8 +10,13 @@ load_dotenv()
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
+if not DISCORD_TOKEN:
+    raise RuntimeError("DISCORD_TOKEN est manquant dans le fichier .env")
+if not GEMINI_API_KEY:
+    raise RuntimeError("GEMINI_API_KEY est manquante dans le fichier .env")
+
 # ---- Personnalité du bot : chargée depuis un fichier local ----
-PERSONNALITE_PATH = "personnalite.txt"
+PERSONNALITE_PATH = os.path.join(os.path.dirname(__file__), "personnalite.txt")
 
 
 def charger_personnalite():
