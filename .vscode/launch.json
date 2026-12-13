@@ -8,7 +8,7 @@
             "program": "${workspaceFolder}/bot.py",
             "cwd": "${workspaceFolder}",
             "console": "integratedTerminal",
-            "python": "C:\\Users\\Lucas\\.lmstudio\\extensions\\backends\\vendor\\_amphibian\\cpython3.11-win-x86@6\\python.exe",
+            "python": "${workspaceFolder}\\venv\\Scripts\\python.exe",
             "justMyCode": true
         }
     ]
